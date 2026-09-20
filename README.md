@@ -116,16 +116,17 @@ MyTV is a shared room device. Its security is calibrated for that environment �
 
 MyTV is fully functional with no account. The MyCloud subscription unlocks internet-dependent services at a single flat rate, covering all features across all your enrolled devices.
 
-| Feature                                   | Without subscription | With MyCloud subscription |
-|-------------------------------------------|----------------------|---------------------------|
-| Local media, voice control, retro gaming  | ✅                   | ✅                        |
-| Screen cast and local network features    | ✅ Local network     | ✅                        |
-| Matrix E2EE video calling (1:1 and group) | —                    | ✅                        |
-| MyCloud media sync (client-side E2EE)     | —                    | ✅                        |
-| Cross-device Netplay via internet relay   | —                    | ✅                        |
-| Encrypted settings and profile backup     | —                    | ✅                        |
-| MyCloud App Store                         | —                    | ✅                        |
-| OTA updates via MyCloud CDN               | Public repository    | MyCloud CDN               |
+| Feature                                       | Without subscription | With MyCloud subscription |
+|-----------------------------------------------|----------------------|---------------------------|
+| Local media, voice control, retro gaming      | ✅                   | ✅                        |
+| Screen cast and local network features        | ✅ Local network     | ✅                        |
+| Matrix E2EE video calling (1:1 and group)     | —                    | ✅                        |
+| MyCloud media sync (client-side E2EE)         | —                    | ✅                        |
+| Cross-device Netplay via internet relay       | —                    | ✅                        |
+| Encrypted settings and profile backup         | —                    | ✅                        |
+| MyCloud App Store (80/20 revenue split)       | —                    | ✅                        |
+| Agent Orchestrator (Muse, Astra, Sonar, Opus) | —                    | ✅                        |
+| OTA updates via MyCloud CDN                   | Public repository    | MyCloud CDN               |
 
 See [MyCloud](https://github.com/ccnfac/MyCloud) for more info.
 
