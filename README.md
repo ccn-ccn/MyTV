@@ -85,7 +85,7 @@ A unified, offline-first media library covering audio, video, photos, and docume
 - **Tier 2 — Local network** · Paired devices on the same Wi-Fi serve their on-device libraries live over an encrypted, authenticated connection. Browse and stream as if it were local.
 - **Tier 3 — MyCloud** · Your synced library is accessible from anywhere with an internet connection. Client-side encrypted before upload — the server holds only ciphertext.
 
-### 👾 Retro Games
+### 👾 Games
 Two clean, non-overlapping gaming modes — no setup complexity, no third-party accounts required.
 
 | Mode              | How it works                                                                                                                                                                                                       |
