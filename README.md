@@ -1,10 +1,10 @@
 ## The Voice-Native Intelligent Touchscreen Platform
 
+MyTV is a premium, voice-first, interactive television and personal computing platform powered by MyOS, open-source Linux and intelligent AI agents. Designed from the ground up for privacy, communication, entertainment and productivity.
+
 <img width="1536" height="1024" alt="0MyTV" src="https://github.com/user-attachments/assets/4212fa61-4732-43a6-8bf4-f0247155c5d0" />
 
 ## **One Display. Every Experience.**
-
-MyTV is a premium, voice-first, interactive television and personal computing platform powered by MyOS, open-source Linux and intelligent AI agents. Designed from the ground up for privacy, communication, entertainment and productivity.
 
 MyTV combines a commercial-grade 4K multitouch display, integrated edge AI computing, wide-angle conferencing, premium audio and hardware-backed security into a single purpose-built appliance.
 
