@@ -364,54 +364,23 @@ Personal wallet keys and biometric templates remain on designated personal devic
 
 ## MyCloud Subscription
 
-MyTV is fully functional for core local use without an account.
+MyTV is fully functional with no account. The MyCloud subscription unlocks internet-dependent services at a single flat rate, covering all features across all your enrolled devices.
 
-One optional MyCloud subscription covers supported internet-dependent services across every enrolled device.
+| Feature                                       | Without subscription | With MyCloud subscription |
+|-----------------------------------------------|----------------------|---------------------------|
+| Local media, voice control, retro gaming      | ✅                   | ✅                        |
+| Screen cast and local network features        | ✅ Local network     | ✅                        |
+| Matrix E2EE video calling (1:1 and group)     | —                    | ✅                        |
+| MyCloud media sync (client-side E2EE)         | —                    | ✅                        |
+| Cross-device Netplay via internet relay       | —                    | ✅                        |
+| Encrypted settings and profile backup         | —                    | ✅                        |
+| MyCloud App Store (80/20 revenue split)       | —                    | ✅                        |
+| Agent Orchestrator (Muse, Astra, Sonar, Opus) | —                    | ✅                        |
+| OTA updates via MyCloud CDN                   | Public repository    | MyCloud CDN               |
 
-| Feature | Without subscription | With MyCloud |
-|---|---|---|
-| Local media | Included | Included |
-| Voice control | Included | Included |
-| Touchscreen and workstation | Included | Included |
-| Retro gaming | Included | Included |
-| Local-network casting | Included | Included |
-| Matrix communication services | — | Included |
-| Encrypted media synchronization | — | Included |
-| Internet Netplay relay | — | Included |
-| Encrypted settings backup | — | Included |
-| MyCloud App Store | — | Included |
-| External agent orchestration | — | Included |
-| Firmware updates | Public distribution | MyCloud CDN |
+See [MyCloud](https://github.com/ccnfac/MyCloud) for more info.
 
-MyCloud App Store retains the 80/20 developer revenue-sharing model.
-
-Core device functionality, local intelligence and essential security updates are not contingent on a subscription.
-
-## Repairability and Longevity
-
-MyTV is designed to remain useful beyond the normal lifecycle of consumer smart televisions.
-
-Serviceable components include:
-
-- Computing module.
-- NVMe storage.
-- Camera assembly.
-- Audio assembly.
-- Wireless connectivity module.
-- Power supply.
-- Supported display and touchscreen assemblies.
-
-The objective is to extend the useful life of the product through software maintenance, hardware repairs and compatible component upgrades.
-
-## Development Status
-
-MyTV is a proposed integrated hardware and software platform under development.
-
-Production specifications, processor selection, manufacturing partners, regulatory certifications and performance targets remain subject to engineering validation.
-
-**MyTV — Entertainment. Communication. Computing. Without compromise on user control.**
-
-
+---
 
 
 
