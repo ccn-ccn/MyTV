@@ -5,8 +5,6 @@
 **One Display. Every Experience.**
 <img width="1672" height="941" alt="0MyOS" src="https://github.com/user-attachments/assets/4d85a7f2-c9fe-47bc-8f5b-933042564c54" />
 
-<img width="1672" height="941" alt="MyOS" src="https://github.com/user-attachments/assets/0a0a91e5-a15a-42c6-b9ca-15099b666ec9" />
-
 MyTV is a premium, voice-first, interactive television and personal computing platform powered by MyOS, open-source Linux and intelligent AI agents. Designed from the ground up for privacy, communication, entertainment and productivity.
 
 MyTV combines a commercial-grade 4K multitouch display, integrated edge AI computing, wide-angle conferencing, premium audio and hardware-backed security into a single purpose-built appliance.
