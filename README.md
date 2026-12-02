@@ -1,4 +1,3 @@
-# MyTV 
 **The World's First Voice Operated Agentic TV Platform**
 
 MyTV is a cutting edge, voice first television system powered by open source Linux and AI agents. Designed for secure and intelligent control over media, communication, and productivity.
