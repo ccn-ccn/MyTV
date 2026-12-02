@@ -4,13 +4,16 @@
 MyTV is a cutting edge, voice first television system powered by open source Linux and AI agents. Designed for secure and intelligent control over media, communication, and productivity.
 <!--
 <img width="1536" height="1024" alt="MyTV3" src="https://github.com/user-attachments/assets/f581b328-6460-4de4-bac6-81a3e982b47d" />
-<img width="1536" height="1024" alt="MyTV" src="https://github.com/user-attachments/assets/528d71ee-1d85-44f1-9471-999271d4f79d" />-->
+<img width="1536" height="1024" alt="MyTV" src="https://github.com/user-attachments/assets/528d71ee-1d85-44f1-9471-999271d4f79d" />
+<img width="1536" height="1024" alt="nec1" src="https://github.com/user-attachments/assets/8bf0feb4-616b-48e6-b33e-157b502dde6c" />
+<img width="1536" height="1024" alt="nec2" src="https://github.com/user-attachments/assets/3b2c9893-8847-40ab-a519-5533d6376a10" />
+-->
 
+<img width="1536" height="1024" alt="0MyTV" src="https://github.com/user-attachments/assets/4212fa61-4732-43a6-8bf4-f0247155c5d0" />
+<img width="1536" height="1024" alt="0MyTV2" src="https://github.com/user-attachments/assets/c84f0943-38eb-49aa-a00f-9cf771c3883a" />
 <img width="1672" height="941" alt="MyOS" src="https://github.com/user-attachments/assets/0a0a91e5-a15a-42c6-b9ca-15099b666ec9" />
 
 
-<img width="1536" height="1024" alt="nec1" src="https://github.com/user-attachments/assets/8bf0feb4-616b-48e6-b33e-157b502dde6c" />
-<img width="1536" height="1024" alt="nec2" src="https://github.com/user-attachments/assets/3b2c9893-8847-40ab-a519-5533d6376a10" />
 
 ## What Makes MyTV Different
 
