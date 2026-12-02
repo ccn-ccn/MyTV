@@ -1,12 +1,12 @@
 # MyTV
 
 <img width="1536" height="1024" alt="0MyTV" src="https://github.com/user-attachments/assets/4212fa61-4732-43a6-8bf4-f0247155c5d0" />
-<img width="1536" height="1024" alt="0MyTV2" src="https://github.com/user-attachments/assets/c84f0943-38eb-49aa-a00f-9cf771c3883a" />
-<img width="1672" height="941" alt="MyOS" src="https://github.com/user-attachments/assets/0a0a91e5-a15a-42c6-b9ca-15099b666ec9" />
 
 ### The Voice-Native Intelligent Touchscreen Platform
 
 **One Display. Every Experience.**
+
+<img width="1672" height="941" alt="MyOS" src="https://github.com/user-attachments/assets/0a0a91e5-a15a-42c6-b9ca-15099b666ec9" />
 
 MyTV is a premium, voice-first, interactive television and personal computing platform powered by MyOS, open-source Linux and intelligent AI agents. Designed from the ground up for privacy, communication, entertainment and productivity.
 
@@ -26,6 +26,8 @@ Most smart television platforms are streaming front-ends with a voice assistant 
 - **Privacy by architecture** — No advertising infrastructure, behavioral profiling or manufacturer-controlled cloud services.
 - **One device, three environments** — Switch seamlessly between television, conference station and workstation.
 - **Built to last** — A serviceable computing module and replaceable storage extend the useful life of the display.
+
+<img width="1536" height="1024" alt="0MyTV2" src="https://github.com/user-attachments/assets/c84f0943-38eb-49aa-a00f-9cf771c3883a" />
 
 ## Product Family
 
