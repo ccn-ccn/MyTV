@@ -2,7 +2,7 @@
 
 <img width="1536" height="1024" alt="0MyTV" src="https://github.com/user-attachments/assets/4212fa61-4732-43a6-8bf4-f0247155c5d0" />
 
-**One Display. Every Experience.**
+## **One Display. Every Experience.**
 
 MyTV is a premium, voice-first, interactive television and personal computing platform powered by MyOS, open-source Linux and intelligent AI agents. Designed from the ground up for privacy, communication, entertainment and productivity.
 
