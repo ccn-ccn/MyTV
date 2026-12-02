@@ -1,4 +1,4 @@
-### The Voice-Native Intelligent Touchscreen Platform
+## The Voice-Native Intelligent Touchscreen Platform
 
 <img width="1536" height="1024" alt="0MyTV" src="https://github.com/user-attachments/assets/4212fa61-4732-43a6-8bf4-f0247155c5d0" />
 
