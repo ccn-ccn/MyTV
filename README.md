@@ -3,6 +3,7 @@
 <img width="1536" height="1024" alt="0MyTV" src="https://github.com/user-attachments/assets/4212fa61-4732-43a6-8bf4-f0247155c5d0" />
 
 **One Display. Every Experience.**
+<img width="1672" height="941" alt="0MyOS" src="https://github.com/user-attachments/assets/4d85a7f2-c9fe-47bc-8f5b-933042564c54" />
 
 <img width="1672" height="941" alt="MyOS" src="https://github.com/user-attachments/assets/0a0a91e5-a15a-42c6-b9ca-15099b666ec9" />
 
